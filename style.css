@@ -70,11 +70,14 @@ body {
   align-items: center;
   background-color: rgb(219, 241, 255);
   border-radius: 12px;
-  padding: 33px 2em; 
+  padding: 33px 2em;
   margin: 0 auto; /* Centers the whole education box on the page */
   margin-bottom: 33px;
 }
-.mca, .trade, .project {
+.mca,
+.trade,
+.project,
+.comm {
   background-color: #fff;
   margin: 10px 0;
   border-radius: 5px;
@@ -83,7 +86,10 @@ body {
 
   box-sizing: border-box;
 }
-.mca p, .trade p,.project p {
+.mca p,
+.trade p,
+.project p,
+.comm p {
   text-align: center;
   padding: 1.3em 0; /* Vertical padding only */
   margin: 0;
@@ -103,21 +109,37 @@ body {
   font-family: "Playwrite NZ Basic", cursive;
   font-size: 2.2rem;
 }
-.trade p{
+.trade p {
   text-transform: uppercase;
 }
 
-.projects{
-  background-color: rgb(234,230,255);
+.projects,
+.contacts {
+  background-color: rgb(234, 230, 255);
   display: flex;
   flex-direction: column;
   align-items: center;
   margin-top: 33px;
-    padding: 33px 2em;
+  padding: 33px 2em;
   border-radius: 12px;
 }
-.projects h3{
+.projects h3,
+.contacts h3 {
   font-size: 2.2rem;
   font-family: "Playwrite NZ Basic", cursive;
   font-weight: 900;
+}
+
+.contacts {
+  background-color: rgb(216, 253, 227);
+}
+.footer {
+  display: grid;
+  place-items: center;
+  background-color: rgb(26, 37, 53);
+  color: #fff;
+  padding: 33px 1.2em;
+}
+.footer p {
+  font-size: 33px;
 }
