@@ -3,6 +3,7 @@
   font-family: "Name";
   src: url(./Corptic\ DEMO.otf);
 }
+
 * {
   margin: 0;
   padding: 0;
@@ -32,7 +33,7 @@ body {
 }
 .role h6 {
   font-size: 1.3em;
-  font-family: "Inter", Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  font-family: "Inter", Impact, "Arial Narrow Bold", sans-serif;
   color: #fff;
   font-style: italic;
   font-weight: 300;
@@ -49,37 +50,59 @@ body {
   padding: 33px 0.9em;
   border-radius: 12px;
 }
-.about p{
-    margin-top: 10px;
-    text-align: center;
-    font-family: "inter",cursive;
-    border-radius: 5px;
+.about p {
+  margin-top: 10px;
+  text-align: center;
+  font-family: "inter", cursive;
+  border-radius: 5px;
+  color: rgb(77, 77, 77);
+  font-weight: 600;
 }
-.about h3, .edu h3{
-    font-size: 
-    2.2rem;
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+.about h3,
+.edu h3 {
+  font-size: 2.2rem;
+  font-family: "Playwrite NZ Basic", cursive;
+  font-weight: 900;
 }
+.edu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgb(219, 241, 255);
+  border-radius: 12px;
+  padding: 33px 2em; 
+  margin: 0 auto; /* Centers the whole education box on the page */
+  margin-bottom: 33px;
+}
+.mca, .trade {
+  background-color: #fff;
+  margin: 10px 0;
+  border-radius: 5px;
+  width: 100%; /* Responsive: takes up 90% of the blue box */
+  max-width: 500px; /* Desktop: won't ever get wider than 500px */
 
-.edu{
-    display: grid;
-    place-items: center;
-    background-color: rgb(219,241,255);
-    border-radius: 12px;
-    padding: 43px 0.4em;
+  box-sizing: border-box;
 }
-.mca p{
-    text-align: center;
-    font-family: "inter",cursive;
-    border-radius: 5px;
-    font-weight: 15px;
+.mca p, .trade p {
+  text-align: center;
+  padding: 1.3em 0; /* Vertical padding only */
+  margin: 0;
+  font-family: "inter", sans-serif;
+  font-weight: 700;
+  letter-spacing: 1.3px;
 }
-
-.mca{
-    background-color: #fff;
-    margin: 1em;
-    padding-top: 1.3em; 
-    padding-bottom: 1.3em; 
-    padding-left: 19.3em;
-    padding-right:19.3em;
+.skills {
+  margin-top: 1.2em;
+  background-color: rgb(254, 241, 190);
+  display: grid;
+  place-items: center;
+  padding: 33px 2em;
+  border-radius: 12px;
+}
+.skills h3 {
+  font-family: "Playwrite NZ Basic", cursive;
+  font-size: 2.2rem;
+}
+.trade p{
+  text-transform: uppercase;
 }
